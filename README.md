@@ -51,7 +51,7 @@ python training/run_training.py
 
 Running the training script starts a new training run; it does not load or necessarily reproduce the exact saved weights distributed with the digital twin.
 
-**The interactive digital twin does not require the original experimental dataset.** It uses the trained neural ODE and fitted transformations provided in `fermionic_digital_twin_tool/artifacts/`. You are free to test this out by following the instructions in "Run the pretrained interactive application" or by playing with the tool on the website.
+**The interactive digital twin does not require the original experimental dataset.** It uses the trained neural ODE and fitted transformations provided in `fermionic_digital_twin_tool/artifacts/`. You are free to test this out by following the instructions under "Run the pretrained interactive application" above, or by playing with the tool on the website.
 
 
 ## Data availability

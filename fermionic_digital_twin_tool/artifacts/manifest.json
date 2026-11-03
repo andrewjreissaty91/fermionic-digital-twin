@@ -1,0 +1,61 @@
+{
+  "model_config": {
+    "image_dir": "./Carrasquilla_Esslinger_Colab/Juan_Data_Raw/",
+    "csv_path": "./Carrasquilla_Esslinger_Colab/Juan_Data_image_parameters.csv",
+    "img_h": 76,
+    "img_w": 240,
+    "N_crop_top": 30,
+    "N_crop_bottom": 30,
+    "N_crop_left": 77,
+    "N_crop_right": 77,
+    "fit_PCA_on": "all_data",
+    "N_PCA": 15,
+    "pca_shift_mode": "image_center",
+    "use_standard_scaler": "False",
+    "use_weighted_loss": "True",
+    "test_fraction": 0.2,
+    "split_seed": 1111,
+    "linear_or_polynomial": "linear",
+    "regression_degree": 1,
+    "validation_fraction": 0.0,
+    "split_seed_validation": 2222,
+    "n_epochs": 15000,
+    "save_every": 100,
+    "lr": 0.001,
+    "width_NN": 64,
+    "depth": 1,
+    "seed_NN": 1234,
+    "batch_size": 32,
+    "activation_function": "relu",
+    "eval_loss_every": 20,
+    "use_layer_norm": "False",
+    "weight_init": "XG",
+    "t_end_pixelNS_evPlot": 2.0,
+    "dt_saveat_pixelNS_evPlot": 0.01,
+    "dt_solve_pixelNS_evPlot": 0.001,
+    "n_subplots_pixelNS_evPlot": 4,
+    "n_experiments_train_GridPlot": 32,
+    "n_experiments_test_GridPlot": 32,
+    "n_experiments_train_combinedGridPlot": 32,
+    "n_experiments_test_combinedGridPlot": 32,
+    "dt_saveat_trainTestGridPlots": 0.01,
+    "dt_solve_trainTestGridPlots": 0.001
+  },
+  "regression_degree": 3,
+  "forward_rank": 109,
+  "inverse_rank": 8,
+  "width_mean_raw": 30.721985815602835,
+  "width_std_raw": 28.179352363080234,
+  "empirical_width_um": [
+    0.36,
+    18.0
+  ],
+  "empirical_times_s": [
+    0.0,
+    1.5
+  ],
+  "image_shape_cropped": [
+    16,
+    86
+  ]
+}

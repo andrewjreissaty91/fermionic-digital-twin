@@ -10,7 +10,7 @@ Interactive project website: https://digitaltwin.phys.ethz.ch
 - `fermionic_digital_twin_tool/`: Streamlit application and inference engine.
 - `fermionic_digital_twin_tool/artifacts/`: pretrained neural ODE, PCA model, fitted polynomial regressions, and manifest.
 
-The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data; those data are not distributed here.
+The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data (images); we are happy to provide those upon reasonable request (for now, those data are not distributed here).
 
 ## Requirements
 

@@ -14,7 +14,7 @@ Research code and pretrained interactive digital twin accompanying **“Building
 - `fermionic_digital_twin_tool/`: Streamlit application and inference engine.
 - `fermionic_digital_twin_tool/artifacts/`: pretrained neural ODE, PCA model, fitted polynomial regressions, and manifest.
 
-The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data (images); we are happy to provide those upon reasonable request (for now, those data are not distributed here), subject to agreement with our experimental collaborators.
+The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data (images); we will likely be happy to provide those upon reasonable request (for now, those data are not distributed here), subject to agreement with our experimental collaborators.
 
 ## Requirements
 
@@ -24,7 +24,7 @@ Python **3.12.8** was used in the original `neural_ode_venv` environment. Instal
 python -m pip install -r requirements.txt
 ```
 
-The pinned versions reflect the research environment, including scikit-learn 1.7.2 used for the pickled regression objects. The `.pkl` files we include here contain fitted components of the digital twin (e.g. regression maps). They are required to run the pretrained model and should not be replaced with files from untrusted sources.
+The pinned versions reflect the research environment, including scikit-learn 1.7.2 used for the pickled regression objects. The `.pkl` files we include here contain fitted components of the digital twin (e.g. regression maps). They are required for the functionality of the interactive digital twin and should not be replaced with files from untrusted sources.
 
 ## Run the pretrained interactive application
 
@@ -41,7 +41,7 @@ The application accepts initial particle and entropy imbalances, channel width, 
 The provided `manifest.json` specifies configuration details for the trained digital twin, including the number of PCA components (15), the complexity of the selected neural ODE (one hidden layer of width 64 and ReLU activation), the use of a weighted loss function (see paper for more details on this), and the selection of the experimental dataset used to train the digital twin. The training configuration specifies 15,000 epochs. The two polynomial regression maps are cubic, with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The empirical channel-width range is 0.36–18 μm, and the empirical evolution-time range is 0–1.5 s. Predictions outside these ranges involve extrapolation.
 
 
-### Training
+## Training
 
 The `training/` directory contains the scripts used to train the neural ODE. The default hyperparameters in `training/run_training.py` correspond to the configuration of the trained neural ODE included in this repository, as documented in `fermionic_digital_twin_tool/artifacts/manifest.json`.
 
@@ -60,7 +60,7 @@ Running the training script starts a new training run; it does not load or neces
 
 ## Data availability
 
-The raw experimental data and private analysis (i.e. plotting) scripts are not included. The model and inference assets are provided so that the trained digital twin can be explored without access to the original dataset. Data access and reuse are subject to separate arrangements with the experimental collaborators- once again, we are happy to share the data if the request is reasonable scientifically.
+The raw experimental data and private analysis (e.g., plotting) scripts are not included in this repository. The trained model and inference assets are provided so that the digital twin can be explored without access to the original dataset. Experimental data may be made available upon reasonable scientific request, subject to agreement with the experimental collaborators.
 
 ## Release notes (TO BE DELETED ONCE EVERYTHING IS FINALIZED)
 

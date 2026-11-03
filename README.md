@@ -36,15 +36,23 @@ The application accepts initial particle and entropy imbalances, channel width, 
 
 The provided `manifest.json` specifies configuration details for the trained digital twin, including the number of PCA components (15), the complexity of the selected neural ODE (one hidden layer of width 64 and ReLU activation), the use of a weighted loss function (see paper for more details on this), and the selection of the experimental dataset used to train the digital twin. The training configuration specifies 15,000 epochs. The two polynomial regression maps are cubic, with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The empirical channel-width range is 0.36–18 μm, and the empirical evolution-time range is 0–1.5 s. Predictions outside these ranges involve extrapolation.
 
-## Training code
 
-The `training/` directory contains the training scripts. From the repository root:
+### Training
+
+The `training/` directory contains the scripts used to train the neural ODE. The default hyperparameters in `training/run_training.py` correspond to the configuration of the trained neural ODE included in this repository, as documented in `fermionic_digital_twin_tool/artifacts/manifest.json`.
+
+From the repository root, training can be started with:
 
 ```bash
 python training/run_training.py
 ```
 
-**Important:** training requires the external experimental dataset in the paths configured in `training/run_training.py`. This repository does **not** ship the raw data, and the training command is not meant to work without those separately obtained inputs. Pretrained inference does not use these data.
+**Important:** Training requires the original experimental dataset at the paths configured in `training/run_training.py`. This repository does **not** include the raw experimental data, so the training command cannot run without separately obtaining those inputs.
+
+Running the training script starts a new training run; it does not load or necessarily reproduce the exact saved weights distributed with the digital twin.
+
+**The interactive digital twin does not require the original experimental dataset.** It uses the trained neural ODE and fitted transformations provided in `fermionic_digital_twin_tool/artifacts/`.
+
 
 ## Data availability
 

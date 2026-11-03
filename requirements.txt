@@ -1,0 +1,24 @@
+# Tested environment: neural_ode_venv (Python 3.12.8)
+
+# Core numerical and neural ODE libraries
+numpy==2.3.4
+scipy==1.16.3
+jax==0.8.0
+jaxlib==0.8.0
+equinox==0.13.2
+diffrax==0.7.0
+optax==0.2.2
+
+# Data processing and fitted artifacts
+scikit-learn==1.7.2
+scikit-image==0.25.2
+pandas==2.3.3
+
+# Interactive digital twin and visualization
+streamlit==1.65.0
+plotly==7.1.0
+matplotlib==3.10.7
+pillow==12.0.0
+
+# Training progress display
+tqdm==4.67.1

@@ -1,0 +1,55 @@
+# Building a Digital Twin of a Fermionic Quantum Gas Simulator
+
+Research code and pretrained interactive digital twin accompanying **“Building a Digital Twin of a Fermionic Quantum Gas Simulator.”**
+
+Interactive project website: https://digitaltwin.phys.ethz.ch
+
+## Contents
+
+- `training/`: neural ODE training implementation and associated utilities.
+- `fermionic_digital_twin_tool/`: Streamlit application and inference engine.
+- `fermionic_digital_twin_tool/artifacts/`: pretrained neural ODE, PCA model, fitted polynomial regressions, and manifest.
+
+The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data; those data are not distributed here.
+
+## Requirements
+
+Python **3.12.8** was used in the original `neural_ode_venv` environment. Install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The pinned versions reflect the research environment, including scikit-learn 1.7.2 used for the pickled regression objects. The shipped `.pkl` files should be treated as trusted release artifacts, not replaced with pickles from unknown sources.
+
+## Run the pretrained interactive application
+
+From the repository root:
+
+```bash
+python -m streamlit run fermionic_digital_twin_tool/app.py
+```
+
+The application accepts initial particle and entropy imbalances, channel width, and final evolution time, and visualizes predicted trajectories and PCA-reconstructed images. The default loaded artifact directory is `fermionic_digital_twin_tool/artifacts/`.
+
+## Pretrained model
+
+The provided `manifest.json` records a model with 15 PCA dimensions, a one-hidden-layer width-64 ReLU neural ODE, weighted loss, and an all-data PCA fit. It records 10,000 training epochs. The two polynomial regression maps are cubic with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The experimental width range recorded in the manifest is 0.36–18 μm, and the empirical time range is 0–1.5 s. Results beyond these ranges are extrapolations.
+
+## Training code
+
+The `training/` directory contains the training scripts. From the repository root:
+
+```bash
+python training/run_training.py
+```
+
+**Important:** training requires the external experimental dataset in the paths configured in `training/run_training.py`. This repository does **not** ship the raw data, and the training command is not meant to work without those separately obtained inputs. Pretrained inference does not use these data.
+
+## Data availability
+
+The raw experimental data and private analysis/artifact-preparation scripts are not included. The model and inference assets are provided so that the trained digital twin can be explored without access to the original dataset. Data access and reuse are subject to separate arrangements with the experimental collaborators.
+
+## Release notes
+
+The application contains a placeholder for the publication link; update this when the paper URL is available. Choose a license and obtain collaborator approval before making the repository public. No license has been selected or granted by this package.

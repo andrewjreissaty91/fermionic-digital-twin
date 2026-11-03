@@ -14,7 +14,7 @@ Research code and pretrained interactive digital twin accompanying **“Building
 - `fermionic_digital_twin_tool/`: Streamlit application and inference engine.
 - `fermionic_digital_twin_tool/artifacts/`: pretrained neural ODE, PCA model, fitted polynomial regressions, and manifest.
 
-The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data (images); we are happy to provide those upon reasonable request (for now, those data are not distributed here).
+The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data (images); we are happy to provide those upon reasonable request (for now, those data are not distributed here), subject to agreement with our experimental collaborators.
 
 ## Requirements
 
@@ -51,7 +51,7 @@ From the repository root, training can be started with:
 python training/run_training.py
 ```
 
-**Important:** Training requires the original experimental dataset at the paths configured in `training/run_training.py`. This repository does **not** include the raw experimental data, so the training command cannot run without separately obtaining those inputs. The data is available upon reasonable request, as stated earlier.
+**Important:** Training requires the original experimental dataset at the paths configured in `training/run_training.py`. This repository does **not** include the raw experimental data, so the training command cannot run without separately obtaining those inputs. The data is available upon reasonable request (subject to agreement from our experimental collaborators), as stated earlier.
 
 Running the training script starts a new training run; it does not load or necessarily reproduce the exact saved weights distributed with the digital twin.
 

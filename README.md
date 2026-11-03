@@ -34,7 +34,7 @@ The application accepts initial particle and entropy imbalances, channel width, 
 
 ## Pretrained model
 
-The provided `manifest.json` records a model with 15 PCA dimensions, a one-hidden-layer width-64 ReLU neural ODE, weighted loss, and an all-data PCA fit. It records 10,000 training epochs. The two polynomial regression maps are cubic with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The experimental width range recorded in the manifest is 0.36–18 μm, and the empirical time range is 0–1.5 s. Results beyond these ranges are extrapolations.
+The provided `manifest.json` contains configuration details for the trained digital twin, including 15 PCA dimensions, a neural ODE with one hidden layer of width 64 and ReLU activation, the use of weighted loss, and PCA fitted on all experimental data. The training configuration specifies 10,000 epochs. The two polynomial regression maps are cubic, with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The empirical channel-width range is 0.36–18 μm, and the empirical evolution-time range is 0–1.5 s. Predictions outside these ranges involve extrapolation.
 
 ## Training code
 

@@ -30,7 +30,7 @@ From the repository root:
 python -m streamlit run fermionic_digital_twin_tool/app.py
 ```
 
-The application accepts initial particle and entropy imbalances, channel width, and final evolution time, and visualizes predicted trajectories and PCA-reconstructed images. The default loaded artifact directory is `fermionic_digital_twin_tool/artifacts/`.
+The application accepts initial particle and entropy imbalances, channel width, and final evolution time, and visualizes predicted trajectories and PCA-reconstructed images. The default loaded artifact directory is `fermionic_digital_twin_tool/artifacts/`. The application is also deployed as the interactive website linked above.
 
 ## Pretrained model
 

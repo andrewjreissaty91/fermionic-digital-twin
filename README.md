@@ -1,4 +1,4 @@
-# Building a Digital Twin of a Fermionic Quantum Gas Simulator
+# Building a Digital Twin of an Analog Unitary Fermi Gas Quantum Simulator
 
 Research code and pretrained interactive digital twin accompanying **“Building a Digital Twin of an Analog Unitary Fermi Gas Quantum Simulator.”**
 

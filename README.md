@@ -20,7 +20,7 @@ Python **3.12.8** was used in the original `neural_ode_venv` environment. Instal
 python -m pip install -r requirements.txt
 ```
 
-The pinned versions reflect the research environment, including scikit-learn 1.7.2 used for the pickled regression objects. The shipped `.pkl` files should be treated as trusted release artifacts, not replaced with pickles from unknown sources.
+The pinned versions reflect the research environment, including scikit-learn 1.7.2 used for the pickled regression objects. The `.pkl` files we include here contain fitted components of the digital twin (e.g. regression maps). They are required to run the pretrained model and should not be replaced with files from untrusted sources.
 
 ## Run the pretrained interactive application
 

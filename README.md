@@ -56,7 +56,7 @@ Running the training script starts a new training run; it does not load or neces
 
 ## Data availability
 
-The raw experimental data and private analysis/artifact-preparation scripts are not included. The model and inference assets are provided so that the trained digital twin can be explored without access to the original dataset. Data access and reuse are subject to separate arrangements with the experimental collaborators.
+The raw experimental data and private analysis (i.e. plotting) scripts are not included. The model and inference assets are provided so that the trained digital twin can be explored without access to the original dataset. Data access and reuse are subject to separate arrangements with the experimental collaborators- once again, we are happy to share the data if the request is reasonable scientifically.
 
 ## Release notes
 

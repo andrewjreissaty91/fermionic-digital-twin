@@ -1,6 +1,6 @@
 # Building a Digital Twin of a Fermionic Quantum Gas Simulator
 
-Research code and pretrained interactive digital twin accompanying **“Building a Digital Twin of a Fermionic Quantum Gas Simulator.”**
+Research code and pretrained interactive digital twin accompanying **“Building a Digital Twin of an Analog Unitary Fermi Gas Quantum Simulator.”**
 
 Interactive project website: https://digitaltwin.phys.ethz.ch
 

@@ -47,7 +47,7 @@ From the repository root, training can be started with:
 python training/run_training.py
 ```
 
-**Important:** Training requires the original experimental dataset at the paths configured in `training/run_training.py`. This repository does **not** include the raw experimental data, so the training command cannot run without separately obtaining those inputs.
+**Important:** Training requires the original experimental dataset at the paths configured in `training/run_training.py`. This repository does **not** include the raw experimental data, so the training command cannot run without separately obtaining those inputs. The data is available upon reasonable request, as stated earlier.
 
 Running the training script starts a new training run; it does not load or necessarily reproduce the exact saved weights distributed with the digital twin.
 

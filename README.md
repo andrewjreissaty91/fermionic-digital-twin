@@ -13,8 +13,12 @@ Research code and pretrained interactive digital twin accompanying **“A Digita
 - `training/`: neural ODE training implementation, polynomial regression fitting, and associated utilities.
 - `fermionic_digital_twin_tool/`: Streamlit application and inference engine.
 - `fermionic_digital_twin_tool/artifacts/`: pretrained neural ODE, PCA model, fitted polynomial regressions, and manifest.
+- `Carrasquilla_Esslinger_Colab/`: original experimental images and associated CSV data.
+    - `Juan_Data_Raw/`: experimental PNG images for spin 1.
+    - `Juan_Data_Raw/spin_2/`: experimental PNG images for spin 2.
+    - `Juan_Data_image_parameters.csv`: experimental parameters and measured physical observables.
 
-The pretrained application runs **without the original experimental images or CSV data**. Training the neural ODE requires the original experimental images, while fitting the polynomial regression maps additionally requires the associated CSV data. These data are not currently distributed here but may be made available upon reasonable request, subject to agreement with our experimental collaborators.
+The pretrained application runs **without the original experimental images or CSV data**. Training the neural ODE requires the original experimental images, while fitting the polynomial regression maps additionally requires the associated CSV data. Both are provided in this repository.
 
 ## Requirements
 

@@ -1,6 +1,6 @@
-# Building a Digital Twin of an Analog Unitary Fermi Gas Quantum Simulator
+# A Digital Twin of Non-Equilibrium Flow in a Strongly Interacting Fermi Gas
 
-Research code and pretrained interactive digital twin accompanying **“Building a Digital Twin of an Analog Unitary Fermi Gas Quantum Simulator.”**
+Research code and pretrained interactive digital twin accompanying **“A Digital Twin of Non-Equilibrium Flow in a Strongly Interacting Fermi Gas.”**
 
 
 **Paper:** [Link to publication (coming soon)]

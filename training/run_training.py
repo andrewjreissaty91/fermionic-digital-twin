@@ -26,7 +26,7 @@ if __name__ == '__main__':
     parser.add_argument('--N_crop_right',default=77)
 
     # PCA: number of components
-    parser.add_argument('--fit_PCA_on', default='pure_train_only') # or 'pure_train_validation' or 'all_data'
+    parser.add_argument('--fit_PCA_on', default='all_data') # 'pure_train_only' or 'pure_train_validation' or 'all_data'
     parser.add_argument('--N_PCA', default=15)
     parser.add_argument('--pca_shift_mode', default='image_center')
     # options: 'unshifted', 'median_train', 'mean_train', 'image_center'
@@ -35,7 +35,7 @@ if __name__ == '__main__':
     parser.add_argument('--use_standard_scaler', default='False') # 'True' or 'False'
 
     # Weighted Loss in the case of no Standard Scaler: new argument
-    parser.add_argument('--use_weighted_loss',default='False')  # 'True'/'False' or 1/0
+    parser.add_argument('--use_weighted_loss',default='True')  # 'True'/'False' or 1/0
 
     # # Train/test split, regression info
     parser.add_argument('--test_fraction',default=0.20)
@@ -45,24 +45,24 @@ if __name__ == '__main__':
 
     # Split of training set into "pure training" (i.e. training subset) and
     # validation sets
-    parser.add_argument('--validation_fraction', default=0.125)
+    parser.add_argument('--validation_fraction', default=0.0) # 'We set to 0.0 when no need for a validation set, e.g. when training on the full dataset
     parser.add_argument('--split_seed_validation', default=2222)
 
     # Neural ODE arguments
-    parser.add_argument('--n_epochs',default=300)
+    parser.add_argument('--n_epochs',default=15000)
     parser.add_argument('--save_every', default=100) # new argument to checkpoint during model saving
     parser.add_argument('--lr',default=1e-3)
-    parser.add_argument('--width_NN',default=10)
-    parser.add_argument('--depth',default=2)
+    parser.add_argument('--width_NN',default=64)
+    parser.add_argument('--depth',default=1)
     parser.add_argument('--seed_NN',default=1234)
     parser.add_argument('--batch_size',default=32)
     parser.add_argument('--activation_function', default='relu') # 'relu', 'gelu', or 'tanh' for now.
     
     # New argument to control how often to evaluate the training and validation loss during training
-    parser.add_argument('--eval_loss_every', default=50)
+    parser.add_argument('--eval_loss_every', default=20)
 
     # Layer Normalization: new argument
-    parser.add_argument('--use_layer_norm', default='True') #'True' or 'False'
+    parser.add_argument('--use_layer_norm', default='False') #'True' or 'False'
 
     # Neural Network parameter initialization
     parser.add_argument('--weight_init', default='XG')  # 'default' or 'XG'

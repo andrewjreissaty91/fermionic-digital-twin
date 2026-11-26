@@ -57,7 +57,7 @@ From the repository root, training can be started with:
 python training/run_training.py
 ```
 
-**Important:** Training requires the original experimental dataset at the paths configured in `training/run_training.py`. This repository does **not** include the raw experimental data, so the training command cannot run without separately obtaining those inputs. The data is available upon reasonable request (subject to agreement from our experimental collaborators), as stated earlier.
+The original experimental images are provided in `Carrasquilla_Esslinger_Colab/Juan_Data_Raw/`. The default data paths in `training/run_training.py` correspond to the directory structure of this repository, so no additional data downloads or path modifications are necessary.
 
 Running the training script starts a new training run; it does not load or necessarily reproduce the exact saved weights distributed with the digital twin.
 
@@ -100,7 +100,11 @@ To use newly fitted regression maps in the interactive application, they must be
 
 ## Data availability
 
-The raw experimental data and private analysis (e.g., plotting) scripts are not included in this repository. The trained model and inference assets are provided so that the digital twin can be explored without access to the original dataset. Experimental data may be made available upon reasonable scientific request, subject to agreement with the experimental collaborators. Additional analysis and plotting scripts used to generate the figures in the manuscript are available upon reasonable request.
+The original experimental dataset used to construct the digital twin is provided in [`Carrasquilla_Esslinger_Colab/`](Carrasquilla_Esslinger_Colab/). It contains 13,847 experimental PNG images for each of the two spin components (27,694 images in total), together with the associated CSV data.
+
+The trained neural ODE, fitted PCA model, and fitted polynomial regression maps are also provided, allowing the digital twin to be explored without needing to retrain the model or accessing the original experimental data.
+
+Additional analysis and plotting scripts used to generate the figures in the manuscript are available upon reasonable request.
 
 ## Release notes (TO BE DELETED ONCE EVERYTHING IS FINALIZED)
 

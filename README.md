@@ -10,11 +10,11 @@ Research code and pretrained interactive digital twin accompanying **“A Digita
 
 ## Contents
 
-- `training/`: neural ODE training implementation and associated utilities.
+- `training/`: neural ODE training implementation, polynomial regression fitting, and associated utilities.
 - `fermionic_digital_twin_tool/`: Streamlit application and inference engine.
 - `fermionic_digital_twin_tool/artifacts/`: pretrained neural ODE, PCA model, fitted polynomial regressions, and manifest.
 
-The pretrained application runs **without the original experimental images or CSV data**. The training scripts require separately supplied experimental data (images); we will likely be happy to provide those upon reasonable request (for now, those data are not distributed here), subject to agreement with our experimental collaborators.
+The pretrained application runs **without the original experimental images or CSV data**. Training the neural ODE requires the original experimental images, while fitting the polynomial regression maps additionally requires the associated CSV data. These data are not currently distributed here but may be made available upon reasonable request, subject to agreement with our experimental collaborators.
 
 ## Requirements
 

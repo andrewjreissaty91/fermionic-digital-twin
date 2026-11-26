@@ -43,6 +43,10 @@ if __name__ == '__main__':
     # # Train/test split, regression info
     parser.add_argument('--test_fraction',default=0.20)
     parser.add_argument('--split_seed',default=1111)
+    
+    # Legacy regression parameters retained for compatibility with the original neural ODE training configuration.
+    # These do not control the polynomial regression maps of the digital twin, which are fitted separately after neural ODE training.
+    # The actual regression settings are specified at the top level of manifest.json.
     parser.add_argument('--linear_or_polynomial',default='linear') # 'Polynomial' is other option
     parser.add_argument('--regression_degree',default=1) # only use in case of polynomial regression... actually may use the degree for filenaming purposes, so keep correct even for LinReg
 

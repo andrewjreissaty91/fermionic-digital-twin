@@ -38,7 +38,9 @@ The application provides an Overview page introducing the experiment and digital
 
 ## Pretrained model
 
-The provided `manifest.json` specifies configuration details for the trained digital twin, including the number of PCA components (15), the complexity of the selected neural ODE (one hidden layer of width 64 and ReLU activation), the use of a weighted loss function (see paper for more details on this), and the selection of the experimental dataset used to train the digital twin. The training configuration specifies 15,000 epochs. The two polynomial regression maps are cubic, with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The empirical channel-width range is 0.36–18 μm, and the empirical evolution-time range is 0–1.5 s. Predictions outside these ranges involve extrapolation.
+The provided [`manifest.json`](fermionic_digital_twin_tool/artifacts/manifest.json) specifies configuration details for the trained digital twin, including the number of PCA components (15), the complexity of the selected neural ODE (one hidden layer of width 64 and ReLU activation), the use of a weighted loss function (see paper for more details on this), and the selection of the experimental dataset used to train the digital twin. The training configuration specifies 15,000 epochs. The two polynomial regression maps are cubic, with ranks 109 (PCA-to-physics) and 8 (physics-to-PCA). The empirical channel-width range is 0.36–18 μm, and the empirical evolution-time range is 0–1.5 s. Predictions outside these ranges involve extrapolation.
+
+
 
 
 ## Training

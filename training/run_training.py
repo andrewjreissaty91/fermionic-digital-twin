@@ -27,6 +27,9 @@ if __name__ == '__main__':
 
     # PCA: number of components
     parser.add_argument('--fit_PCA_on', default='all_data') # 'pure_train_only' or 'pure_train_validation' or 'all_data'
+    # 'pure_train_only' = split dataset into Train-Validate-Test and train only on Training Set which we call "Pure Training Set" here, or PureTrain for shorthand.
+    # 'pure_train_validation' = long-winded way of saying actually only do a Train-Test split, no need to further split Training Set into PureTrain and Validate.
+    # 'all_data' = train on full dataset, we use this for the final simulator to run synthetix experiments.
     parser.add_argument('--N_PCA', default=15)
     parser.add_argument('--pca_shift_mode', default='image_center')
     # options: 'unshifted', 'median_train', 'mean_train', 'image_center'
@@ -43,8 +46,7 @@ if __name__ == '__main__':
     parser.add_argument('--linear_or_polynomial',default='linear') # 'Polynomial' is other option
     parser.add_argument('--regression_degree',default=1) # only use in case of polynomial regression... actually may use the degree for filenaming purposes, so keep correct even for LinReg
 
-    # Split of training set into "pure training" (i.e. training subset) and
-    # validation sets
+    # Split of training set into "pure training" (i.e. training subset) and validation sets
     parser.add_argument('--validation_fraction', default=0.0) # 'We set to 0.0 when no need for a validation set, e.g. when training on the full dataset
     parser.add_argument('--split_seed_validation', default=2222)
 

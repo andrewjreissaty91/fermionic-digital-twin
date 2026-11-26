@@ -41,6 +41,7 @@
     "dt_saveat_trainTestGridPlots": 0.01,
     "dt_solve_trainTestGridPlots": 0.001
   },
+  "regression_note": "The regression parameters in model_config above are legacy training parameters. The actual polynomial regression maps are fitted separately after neural ODE training using the settings below.",
   "regression_degree": 3,
   "forward_rank": 109,
   "inverse_rank": 8,

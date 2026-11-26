@@ -4,9 +4,13 @@ Run from the repository root with:
     python -m training.fit_regression_maps
 
 Requires the original experimental PNG images and their associated CSV file.
-By default, use the distributed PCA model and manifest, and write the fitted
-maps to a separate directory (never overwrite existing regression files).
-Only the unscaled PCA representation used by the final model is supported.
+
+By default, uses the fitted PCA model and manifest provided in
+fermionic_digital_twin_tool/artifacts/ and saves the newly fitted
+regression maps to a separate directory without overwriting existing files.
+
+Only the unscaled PCA representation used by the final digital twin
+(i.e., use_standard_scaler=False) is supported.
 """
 
 import argparse

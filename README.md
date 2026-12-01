@@ -102,6 +102,8 @@ To use newly fitted regression maps in the interactive application, they must be
 
 The original experimental dataset used to construct the digital twin is provided in [`Carrasquilla_Esslinger_Colab/`](Carrasquilla_Esslinger_Colab/). It contains 13,847 experimental PNG images for each of the two spin components (27,694 images in total), together with the associated CSV data.
 
+Due to GitHub's directory display limit, not all experimental images are visible when browsing the repository online. The complete dataset is included when cloning the repository or downloading it as a ZIP archive.
+
 The trained neural ODE, fitted PCA model, and fitted polynomial regression maps are also provided, allowing the digital twin to be explored without retraining the model or accessing the original experimental data.
 
 Additional analysis and plotting scripts used to generate the figures in the manuscript are available upon reasonable request.

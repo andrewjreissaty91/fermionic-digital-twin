@@ -107,3 +107,7 @@ Due to GitHub's directory display limit, not all experimental images are visible
 The trained neural ODE, fitted PCA model, and fitted polynomial regression maps are also provided, allowing the digital twin to be explored without retraining the model or accessing the original experimental data.
 
 Additional analysis and plotting scripts used to generate the figures in the manuscript are available upon reasonable request.
+
+## License
+
+The original research software in this repository is licensed under the MIT License (see [LICENSE](LICENSE)). This license does not extend to the experimental dataset, pretrained model artifacts, or third-party materials.

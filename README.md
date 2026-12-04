@@ -107,7 +107,3 @@ Due to GitHub's directory display limit, not all experimental images are visible
 The trained neural ODE, fitted PCA model, and fitted polynomial regression maps are also provided, allowing the digital twin to be explored without retraining the model or accessing the original experimental data.
 
 Additional analysis and plotting scripts used to generate the figures in the manuscript are available upon reasonable request.
-
-## Release notes (TO BE DELETED ONCE EVERYTHING IS FINALIZED)
-
-DELETE ONCE EVERYTHING IS FINALIZED: The application contains a placeholder for the publication link; update this when the paper URL is available. Choose a license and obtain collaborator approval before making the repository public. No license has been selected or granted by this package.

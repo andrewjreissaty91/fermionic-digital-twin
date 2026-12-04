@@ -1,6 +1,6 @@
 # A Digital Twin of Non-Equilibrium Flow in a Strongly Interacting Fermi Gas
 
-Research code and pretrained interactive digital twin accompanying **“A Digital Twin of Non-Equilibrium Flow in a Strongly Interacting Fermi Gas.”**
+Research code and pretrained interactive digital twin accompanying **“A digital twin of non-equilibrium flow in a strongly interacting Fermi gas.”**
 
 
 **Paper:** [arXiv:2612.04514](https://arxiv.org/abs/2612.04514)

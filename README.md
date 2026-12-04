@@ -110,4 +110,8 @@ Additional analysis and plotting scripts used to generate the figures in the man
 
 ## License
 
-The original research software in this repository is licensed under the MIT License (see [LICENSE](LICENSE)). This license does not extend to the experimental dataset, pretrained model artifacts, or third-party materials.
+The original research software and pretrained model artifacts in this repository are licensed under the MIT License (see [LICENSE](LICENSE)).
+
+The experimental images and associated CSV data are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license (see [data license](Carrasquilla_Esslinger_Colab/LICENSE)).
+
+Third-party materials remain subject to their respective licenses.
